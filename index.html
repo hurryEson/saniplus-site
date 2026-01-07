@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saniplus – Badkamer & Sanitair</title>
+  <meta name="description" content="Ontdek sanitair, badkamers, meubels en accessoires. Altijd scherpe prijzen en snelle levering." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top announcement bar -->
+  <div class="topbar">
+    <div class="container">
+      <span>✓ Gratis bezorging vanaf €50 · ✓ 30 dagen retour</span>
+      <a class="topbar-link" href="#showrooms" aria-label="Winkels en showrooms">Winkels & Showrooms</a>
+    </div>
+  </div>
+
+  <!-- Header with logo, search, and quick links -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Saniplus Home">
+        <img src="assets/logo.svg" alt="Saniplus" height="32" />
+      </a>
+
+      <form class="search" action="#search" method="get" role="search">
+        <input type="search" name="q" placeholder="Zoek sanitair, meubels, kranen..." aria-label="Zoeken" />
+        <button type="submit" aria-label="Zoeken">Zoeken</button>
+      </form>
+
+      <nav class="quick-links" aria-label="Snelkoppelingen">
+        <a href="#support">Klantenservice</a>
+        <a href="#wishlist">Bestellijst</a>
+        <a href="#account">Account</a>
+        <a href="#cart" class="cart">Winkelwagen</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Menu openen" aria-expanded="false">☰</button>
+    </div>
+
+    <!-- Main navigation -->
+    <nav class="main-nav container" id="mainNav" aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="#badkamer">Badkamer</a></li>
+        <li><a href="#toiletten">Toiletten</a></li>
+        <li><a href="#douches">Douches</a></li>
+        <li><a href="#badmeubels">Badmeubels</a></li>
+        <li><a href="#kranen">Kranen</a></li>
+        <li><a href="#accessoires">Accessoires</a></li>
+        <li><a href="#merken">Merken</a></li>
+        <li><a href="#outlet">Outlet</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero banner / carousel -->
+  <section class="hero">
+    <div class="container">
+      <div class="carousel" id="heroCarousel" aria-roledescription="carousel">
+        <!-- Slide 1 -->
+        <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1615874959474-d6f5f6a06f2b?q=80&w=1600&auto=format&fit=crop');">
+          <div class="slide-content">
+            <h1 class="hero-title">
+              <span class="only-xs">Jouw nieuwe badkamer, topprijs</span>
+              <span class="only-sm-md">Jouw nieuwe badkamer voor de beste prijs</span>
+              <span class="only-lg-xl">Jouw nieuwe badkamer—stijlvol, betaalbaar en snel geleverd</span>
+            </h1>
+
+            <p class="hero-text">
+              <span class="only-xs">Bespaar met onze winterdeals.</span>
+              <span class="only-sm-md">Ontdek de nieuwste trends en bespaar met onze winterdeals.</span>
+              <span class="only-lg-xl">Ontdek de nieuwste trends, scherpe acties en snelle levering in heel Nederland.</span>
+            </p>
+
+            <div class="hero-actions">
+              <a href="#acties" class="btn btn-primary hero-cta">
+                <span class="only-xs">Bekijk deals</span>
+                <span class="only-sm-md">Bekijk acties</span>
+                <span class="only-lg-xl">Bekijk alle winteracties</span>
+              </a>
+              <a href="#advies" class="btn btn-secondary hero-cta hero-cta--secondary">
+                <span class="only-xs">Advies</span>
+                <span class="only-sm-md">Persoonlijk advies</span>
+                <span class="only-lg-xl">Plan gratis adviesgesprek</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1564540577171-e9f0f4b3d98b?q=80&w=1600&auto=format&fit=crop');">
+          <div class="slide-content">
+            <h1 class="hero-title">
+              <span class="only-xs">Complete toiletsets</span>
+              <span class="only-sm-md">Complete toiletsets met korting</span>
+              <span class="only-lg-xl">Complete toiletsets met montage-opties en extra korting</span>
+            </h1>
+            <p class="hero-text">
+              <span class="only-xs">Snel in huis.</span>
+              <span class="only-sm-md">Montageklaar, snel geleverd.</span>
+              <span class="only-lg-xl">Montageklaar, snel geleverd—keuze uit topmerken en stijlen.</span>
+            </p>
+            <div class="hero-actions">
+              <a href="#toiletsets" class="btn btn-primary hero-cta">
+                <span class="only-xs">Shop toiletsets</span>
+                <span class="only-sm-md">Shop toiletsets</span>
+                <span class="only-lg-xl">Shop alle toiletsets</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="prev" aria-label="Vorige">‹</button>
+          <button class="next" aria-label="Volgende">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USP strip -->
+  <section class="usps" aria-label="Unique Selling Points">
+    <div class="container usps-inner">
+      <div class="usp">
+        <span class="icon" aria-hidden="true">🚚</span>
+        <div>
+          <strong>Snelle levering</strong>
+          <small>Voor 22:00 besteld, morgen in huis*</small>
+        </div>
+      </div>
+      <div class="usp">
+        <span class="icon" aria-hidden="true">💬</span>
+        <div>
+          <strong>Advies op maat</strong>
+          <small>Experts helpen je kiezen</small>
+        </div>
+      </div>
+      <div class="usp">
+        <span class="icon" aria-hidden="true">💳</span>
+        <div>
+          <strong>Veilig betalen</strong>
+          <small>iDEAL, Creditcard, Klarna</small>
+        </div>
+      </div>
+      <div class="usp">
+        <span class="icon" aria-hidden="true">🏷️</span>
+        <div>
+          <strong>Scherpe prijzen</strong>
+          <small>Dagelijkse deals</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category grid -->
+  <section class="categories">
+    <div class="container">
+      <h2>Populaire categorieën</h2>
+      <div class="grid">
+        <a class="card" href="#badmeubels" aria-label="Badmeubels">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=800&auto=format&fit=crop" alt="Badmeubel in moderne badkamer" loading="lazy" />
+          <h3>Badmeubels</h3>
+        </a>
+        <a class="card" href="#douches" aria-label="Douches">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=800&auto=format&fit=crop" alt="Moderne douche" loading="lazy" />
+          <h3>Douches</h3>
+        </a>
+        <a class="card" href="#toiletten" aria-label="Toiletten">
+          <img src="https://images.unsplash.com/photo-1613541444077-1c4cb9522f53?q=80&w=800&auto=format&fit=crop" alt="Toilet" loading="lazy" />
+          <h3>Toiletten</h3>
+        </a>
+        <a class="card" href="#kranen" aria-label="Kranen">
+          <img src="https://images.unsplash.com/photo-1524758631624-1d42a85d7b86?q=80&w=800&auto=format&fit=crop" alt="Moderne kraan" loading="lazy" />
+          <h3>Kranen</h3>
+        </a>
+        <a class="card" href="#accessoires" aria-label="Accessoires">
+          <img src="https://images.unsplash.com/photo-1523419484867-b9b3ade0a6b1?q=80&w=800&auto=format&fit=crop" alt="Badkamer accessoires" loading="lazy" />
+          <h3>Accessoires</h3>
+        </a>
+        <a class="card" href="#complete-badkamers" aria-label="Complete badkamers">
+          <img src="https://images.unsplash.com/photo-1622206766195-1b6f1c0a5905?q=80&w=800&auto=format&fit=crop" alt="Complete badkamer" loading="lazy" />
+          <h3>Complete badkamers</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo banners -->
+  <section class="promos">
+    <div class="container grid-2">
+      <a class="promo" href="#winter-sale" style="background-image:url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop');" aria-label="Winter Sale">
+        <div class="promo-content">
+          <h3>Winter Sale</h3>
+          <p>Tot 40% korting op douchecabines</p>
+          <span class="btn btn-light">Shop nu</span>
+        </div>
+      </a>
+      <a class="promo" href="#installatieservice" style="background-image:url('https://images.unsplash.com/photo-1610375816920-1a472d6a20b4?q=80&w=1200&auto=format&fit=crop');" aria-label="Installatieservice">
+        <div class="promo-content">
+          <h3>Installatieservice</h3>
+          <p>Professioneel gemonteerd</p>
+          <span class="btn btn-light">Meer info</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Content teaser -->
+  <section class="content">
+    <div class="container">
+      <h2>Waarom kiezen voor Saniplus?</h2>
+      <p>
+        We combineren scherpe prijzen met deskundig advies en snelle levering.
+        Of je nu een complete badkamer zoekt of een nieuwe kraan, je vindt het bij ons.
+      </p>
+      <ul class="checks">
+        <li>Ruim assortiment van topmerken</li>
+        <li>Deskundige ondersteuning bij keuze en montage</li>
+        <li>Transparante prijzen en duidelijke levertijden</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Klantenservice</h4>
+        <ul>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#bezorgen">Bestellen & Bezorgen</a></li>
+          <li><a href="#retour">Retourneren</a></li>
+          <li><a href="#garantie">Garantie</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informatie</h4>
+        <ul>
+          <li><a href="#showrooms">Showrooms</a></li>
+          <li><a href="#montage">Montageservice</a></li>
+          <li><a href="#zakelijk">Zakelijk</a></li>
+          <li><a href="#vacatures">Vacatures</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nieuwsbrief</h4>
+        <p>Ontvang acties en tips direct in je inbox.</p>
+        <form class="newsletter" action="#newsletter" method="post">
+          <input type="email" placeholder="E-mailadres" aria-label="E-mailadres" required />
+          <button type="submit">Aanmelden</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© 2026 Saniplus. Alle rechten voorbehouden.</small>
+      <nav class="legal" aria-label="Juridisch">
+        <a href="#privacy">Privacy</a>
+        <a href="#cookies">Cookies</a>
+        <a href="#terms">Algemene voorwaarden</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
